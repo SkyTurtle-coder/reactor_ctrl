@@ -5,6 +5,6 @@ PyMySQL[rsa]==1.2.4
 # RSA extra dependency, pinned to keep the security fixes in deployments.
 cryptography==50.0.2
 python-dotenv==1.2.4
-SQLAlchemy==2.1.9
+SQLAlchemy==2.1.10
 Werkzeug==3.1.9
 gunicorn==27.0.1; sys_platform != "win32"
